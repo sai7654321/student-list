@@ -1,0 +1,102 @@
+/* Global styles */
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #213547;
+  background: linear-gradient(135deg, #eef2ff, #c7d2fe, #a5b4fc);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+#root {
+  width: 100%;
+  max-width: 800px;
+  padding: 24px;
+}
+
+
+.app {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.student-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 16px 0 20px;
+}
+
+.student-list li {
+  padding: 8px;
+  margin: 6px 0;
+  border-radius: 6px;
+  background-color: #f8f9ff;
+  border: 1px solid #e2e8f0;
+  font-size: 1rem;
+  transition: transform 0.1s ease-in-out;
+}
+
+.student-list li:hover {
+  transform: scale(1.02);
+  background-color: #eef2ff;
+}
+
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+button {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 0.45em 0.9em;
+  font-size: 0.9em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.1s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #dbe4ff;
+  border-color: #6366f1;
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.active-page {
+  background-color: #6366f1;
+  color: #ffffff;
+  border-color: #6366f1;
+  transform: scale(1.05);
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #1e3a8a;
+}
